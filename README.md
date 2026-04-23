@@ -1,4 +1,4 @@
-# PgsqlMyAdmin - PostgreSQL Management Suite
+# PostgresAdmin - PostgreSQL Management Suite
 
 A complete web-based PostgreSQL database management tool, built with PHP. Think of it as **phpMyAdmin, but for PostgreSQL** — simple, clean, and gets the job done.
 
