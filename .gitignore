@@ -1,0 +1,39 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & Credentials
+.env
+.env.*
+config/database.php
+*.key
+*.pem
+*.crt
+
+# Logs
+*.log
+error_log
+
+# Temp files
+*.tmp
+*.bak
+*.orig
+phpinfo*.php
+
+# Dependencies (if any added later)
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+
+# Uploads / User data
+uploads/
+tmp/
